@@ -10,6 +10,11 @@ Manual testing project focused on core e-commerce functionality.
 - Functional Testing
 - Exploratory Testing
 
+## Project Structure
+
+- test-cases/ – screenshots of test cases created and executed during the project.
+- bug-reports/ – screenshots of reported defects, including steps to reproduce, expected results and actual results.
+
 ## Scope
 
 - User Registration
@@ -27,4 +32,7 @@ Manual testing project focused on core e-commerce functionality.
 
 ## Evidence
 
-This repository contains sample bug reports created during the project.
+- This repository contains sample bug reports created during the project.
+- Screenshots of executed test cases.
+- Documented defects with reproduction steps and expected/actual results.
+- Test documentation originally created in TestRail and Jira.
