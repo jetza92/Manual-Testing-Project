@@ -7,6 +7,7 @@ Manual testing project focused on core e-commerce functionality.
 ## Tools Used
 
 - Jira
+- TestRail
 - Functional Testing
 - Exploratory Testing
 
@@ -32,7 +33,6 @@ Manual testing project focused on core e-commerce functionality.
 
 ## Evidence
 
-- This repository contains sample bug reports created during the project.
-- Screenshots of executed test cases.
-- Documented defects with reproduction steps and expected/actual results.
-- Test documentation originally created in TestRail and Jira.
+- Selected screenshots of test cases originally created and executed in TestRail.
+- Screenshots of bug reports documented in Jira.
+- Test documentation demonstrating test design, execution and defect reporting.
